@@ -13,13 +13,11 @@
 - **Message Queue:** Apache Kafka (in progress)
 - **Real-time:** WebSockets (in progress)
 
-## Status
 
-🚧 Currently building — see progress in commits.
 
 ---
 
-## What Is This? (Explain Like I'm 5)
+## What Is This? 
 
 Imagine Google Docs — but instead of writing essays together, you and your friends write **code** together. When you press "Run", your code doesn't run on your laptop. It flies through the internet, lands on a server, gets locked inside a tiny secure box (a Docker container), runs there safely, and the result comes back to everyone in the room within a second.
 
